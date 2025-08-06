@@ -1,0 +1,6 @@
+@OnlineBankingFinal_HostAddress = http://localhost:5230
+
+GET {{OnlineBankingFinal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
